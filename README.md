@@ -28,3 +28,7 @@ Thiranex – Data Analysis Internship
 
 ## Project Type
 Task 1: Sales & Revenue Analysis
+
+## Dashboard Preview
+
+![Sales Dashboard](dashboard-preview.png.png)
