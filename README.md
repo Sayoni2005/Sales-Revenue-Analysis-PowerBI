@@ -31,4 +31,4 @@ Task 1: Sales & Revenue Analysis
 
 ## Dashboard Preview
 
-![Sales Dashboard](dashboard-preview.png.png)
+![Sales Dashboard](dashboard-preview.png)
